@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#142b47">
+  <meta name="description" content="臺灣人口脈動：2026年人口趨勢、自然增減與年齡結構互動圖表。">
+  <title>臺灣人口脈動｜2026 統計圖表</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="#top"><span>人</span><strong>臺灣人口脈動<small>POPULATION PULSE</small></strong></a>
+    <button class="menu" type="button" aria-label="開啟選單" aria-controls="nav" aria-expanded="false">選單</button>
+    <nav id="nav" aria-label="主要選單"><a href="#trend">人口趨勢</a><a href="#natural">自然增減</a><a href="#age">年齡結構</a><a href="#notes">資料說明</a><a class="source-link" href="https://www.stat.gov.tw/Point.aspx?sid=t.9&n=3588&sms=11480" target="_blank" rel="noopener noreferrer">官方統計 ↗</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div><p class="eyebrow">2026 年 6 月｜戶籍登記人口</p><h1>數字裡，<br><em>看見臺灣正在改變。</em></h1><p class="lead">用清楚的趨勢線與比較圖，理解人口減少、出生死亡差距，以及高齡人口占比的變化。</p><a class="button" href="#trend">開始看數據 ↓</a></div>
+      <div class="hero-number"><span>期末人口數</span><strong>23,243,565</strong><b>人</b><p>較 2025 年同月 <em>−103,176 人</em></p><div class="pulse" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </section>
+
+    <section class="metrics" aria-label="2026年6月摘要"><article><small>較上月</small><strong>−9,076</strong><span>連續第 30 個月負成長</span></article><article><small>較去年同月</small><strong>−0.44%</strong><span>平均每天減少 282.67 人</span></article><article><small>65 歲以上占比</small><strong>20.49%</strong><span>4,761,941 人</span></article></section>
+
+    <section class="section" id="trend">
+      <header class="section-head"><div><p class="section-no">01 / 人口趨勢</p><h2>半年減少 45,480 人</h2></div><p>2026 年 1 月至 6 月，每月底人口數持續下降。將游標移到折線上的月份可查看精確數值。</p></header>
+      <div class="chart-wrap"><div class="chart-title"><strong>期末人口數</strong><span>單位：萬人</span></div><svg id="lineChart" class="chart" role="img" aria-label="2026年1月至6月臺灣期末人口數折線圖"></svg><p id="lineDetail" class="chart-detail" aria-live="polite">6 月：23,243,565 人</p></div>
+    </section>
+
+    <section class="dark-section" id="natural">
+      <header class="section-head"><div><p class="section-no">02 / 自然增減</p><h2>死亡人數持續高於出生人數</h2></div><p>2026 年上半年各月出生與死亡登記人數。兩者差距是人口自然減少的主要來源。</p></header>
+      <div class="chart-wrap dark"><div class="chart-title"><strong>每月出生與死亡人數</strong><div class="legend"><span class="birth">出生</span><span class="death">死亡</span></div></div><svg id="barChart" class="chart" role="img" aria-label="2026年1月至6月出生與死亡人數比較圖"></svg><p id="barDetail" class="chart-detail" aria-live="polite">6 月：出生 7,324 人、死亡 16,340 人，自然減少 9,016 人</p></div>
+    </section>
+
+    <section class="section age-section" id="age">
+      <header class="section-head"><div><p class="section-no">03 / 年齡結構</p><h2>每 5 人就有 1 人超過 65 歲</h2></div><p>截至 2026 年 6 月底，65 歲以上人口占 20.49%，0–14 歲人口占 11.34%。</p></header>
+      <div class="age-layout"><div class="donut" role="img" aria-label="2026年6月底年齡結構：0至14歲11.34%，15至64歲68.18%，65歲以上20.49%"><div><strong>23.24</strong><span>百萬人</span></div></div><div class="age-list"><article><i class="young"></i><div><small>0–14 歲</small><strong>2,634,717 人</strong></div><b>11.34%</b></article><article><i class="working"></i><div><small>15–64 歲</small><strong>15,846,907 人</strong></div><b>68.18%</b></article><article><i class="senior"></i><div><small>65 歲以上</small><strong>4,761,941 人</strong></div><b>20.49%</b></article></div></div>
+    </section>
+
+    <section class="notes" id="notes"><div><p class="section-no">04 / 資料說明</p><h2>怎麼閱讀這些數字？</h2></div><div class="note-grid"><article><b>期末人口</b><p>指每月底戶籍登記人口數，並非普查的常住人口。</p></article><article><b>自然增減</b><p>出生人數減去死亡人數；未包含遷入與遷出造成的社會增減。</p></article><article><b>資料期間</b><p>圖表涵蓋 2026 年 1–6 月，年齡結構為 6 月底資料。</p></article></div><a href="https://www.moi.gov.tw/News_Content.aspx?n=9&s=339517&sms=9009" target="_blank" rel="noopener noreferrer">查看內政部 2026 年 6 月戶口統計分析 ↗</a></section>
+  </main>
+  <footer><strong>臺灣人口脈動</strong><p>資料來源：行政院主計總處「人口數（期底）」、內政部戶政司月報。資料擷取：2026-07-17。</p><a href="https://www.stat.gov.tw/Point.aspx?sid=t.9&n=3588&sms=11480" target="_blank" rel="noopener noreferrer">原始來源 ↗</a></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
